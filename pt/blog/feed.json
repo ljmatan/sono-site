@@ -1,7 +1,31 @@
 {
   "language": "pt",
-  "updated": "2026-11-15",
+  "updated": "2026-12-09",
   "posts": [
+    {
+      "slug": "the-tablet-is-not-a-treat",
+      "title": "O tablet não é um prêmio: CAA e regras de tempo de tela",
+      "description": "Limites genéricos de tempo de tela podem silenciar um dispositivo de comunicação. Como separar a CAA do entretenimento, definir limites justos e manter a voz disponível.",
+      "date": "2026-12-09",
+      "minutes": 5,
+      "url": "https://sono.click/pt/blog/the-tablet-is-not-a-treat/"
+    },
+    {
+      "slug": "phone-calls-and-video-chats",
+      "title": "Ligações e videochamadas: uma voz na linha",
+      "description": "Uma ligação tira o rosto, o apontar e a sala compartilhada. Formas práticas de preparar um roteiro, testar o som e continuar na conversa com CAA.",
+      "date": "2026-12-09",
+      "minutes": 5,
+      "url": "https://sono.click/pt/blog/phone-calls-and-video-chats/"
+    },
+    {
+      "slug": "cooking-together",
+      "title": "Cozinhar juntos: CAA na bancada da cozinha",
+      "description": "Cozinhar dá motivos reais para pedir, escolher, esperar e ajudar. Como preparar uma receita simples, modelar palavras centrais e manter a cozinha segura sem assumir tudo.",
+      "date": "2026-12-09",
+      "minutes": 5,
+      "url": "https://sono.click/pt/blog/cooking-together/"
+    },
     {
       "slug": "paper-first",
       "title": "Primeiro o papel: a placa sem bateria que vai a todo lugar",

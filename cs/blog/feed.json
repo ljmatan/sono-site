@@ -1,7 +1,31 @@
 {
   "language": "cs",
-  "updated": "2026-11-15",
+  "updated": "2026-12-09",
   "posts": [
+    {
+      "slug": "the-tablet-is-not-a-treat",
+      "title": "Tablet není odměna: AAK a pravidla času u obrazovky",
+      "description": "Obecné limity času u obrazovky mohou umlčet komunikační zařízení. Jak oddělit AAK od zábavy, nastavit spravedlivé hranice a udržet hlas dostupný.",
+      "date": "2026-12-09",
+      "minutes": 4,
+      "url": "https://sono.click/cs/blog/the-tablet-is-not-a-treat/"
+    },
+    {
+      "slug": "phone-calls-and-video-chats",
+      "title": "Telefonáty a videohovory: hlas na druhé straně linky",
+      "description": "Hovor bere tvář, ukazování a společnou místnost. Praktické způsoby, jak připravit scénář, otestovat zvuk a zůstat v rozhovoru s AAK.",
+      "date": "2026-12-09",
+      "minutes": 4,
+      "url": "https://sono.click/cs/blog/phone-calls-and-video-chats/"
+    },
+    {
+      "slug": "cooking-together",
+      "title": "Společné vaření: AAK u kuchyňské linky",
+      "description": "Vaření dává skutečné důvody ptát se, vybírat, čekat a pomáhat. Jak připravit jednoduchý recept, modelovat jádrová slova a udržet kuchyni bezpečnou, aniž byste převzali všechno.",
+      "date": "2026-12-09",
+      "minutes": 4,
+      "url": "https://sono.click/cs/blog/cooking-together/"
+    },
     {
       "slug": "paper-first",
       "title": "Nejdřív papír: tabule bez baterie, která jde všude",

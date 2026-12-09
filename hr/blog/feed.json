@@ -1,7 +1,31 @@
 {
   "language": "hr",
-  "updated": "2026-11-15",
+  "updated": "2026-12-09",
   "posts": [
+    {
+      "slug": "the-tablet-is-not-a-treat",
+      "title": "Tablet nije nagrada: potpomognuta komunikacija i pravila o vremenu pred zaslonom",
+      "description": "Opća ograničenja vremena pred zaslonom mogu ušutkati komunikacijski uređaj. Kako odvojiti potpomognutu komunikaciju od zabave, postaviti poštene granice i sačuvati glas dostupnim.",
+      "date": "2026-12-09",
+      "minutes": 4,
+      "url": "https://sono.click/hr/blog/the-tablet-is-not-a-treat/"
+    },
+    {
+      "slug": "phone-calls-and-video-chats",
+      "title": "Telefonski i videopozivi: glas na drugoj strani žice",
+      "description": "Poziv uklanja lice, pokazivanje i zajedničku sobu. Praktični načini da pripremite scenarij, provjerite zvuk i ostanete u razgovoru uz potpomognutu komunikaciju.",
+      "date": "2026-12-09",
+      "minutes": 4,
+      "url": "https://sono.click/hr/blog/phone-calls-and-video-chats/"
+    },
+    {
+      "slug": "cooking-together",
+      "title": "Kuhanje zajedno: potpomognuta komunikacija uz kuhinjsku radnu plohu",
+      "description": "Kuhanje daje prave razloge za pitanje, odabir, čekanje i pomaganje. Kako pripremiti jednostavan recept, modelirati osnovne riječi i održati kuhinju sigurnom bez preuzimanja svega.",
+      "date": "2026-12-09",
+      "minutes": 4,
+      "url": "https://sono.click/hr/blog/cooking-together/"
+    },
     {
       "slug": "paper-first",
       "title": "Prvo papir: ploča bez baterije koja ide svugdje",

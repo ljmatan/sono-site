@@ -1,7 +1,31 @@
 {
   "language": "da",
-  "updated": "2026-11-15",
+  "updated": "2026-12-09",
   "posts": [
+    {
+      "slug": "the-tablet-is-not-a-treat",
+      "title": "Tabletten er ikke en belønning: ASK og skærmtidsregler",
+      "description": "Generelle skærmtidsgrænser kan gøre en kommunikationsenhed tavs. Hvordan du adskiller ASK fra underholdning, sætter fair grænser og holder stemmen tilgængelig.",
+      "date": "2026-12-09",
+      "minutes": 4,
+      "url": "https://sono.click/da/blog/the-tablet-is-not-a-treat/"
+    },
+    {
+      "slug": "phone-calls-and-video-chats",
+      "title": "Telefonsamtaler og videosamtaler: en stemme i den anden ende",
+      "description": "Et opkald fjerner ansigtet, pegefingeren og det fælles rum. Praktiske måder at forberede et manuskript, teste lyden og blive i samtalen med ASK.",
+      "date": "2026-12-09",
+      "minutes": 4,
+      "url": "https://sono.click/da/blog/phone-calls-and-video-chats/"
+    },
+    {
+      "slug": "cooking-together",
+      "title": "At lave mad sammen: ASK ved køkkenbordet",
+      "description": "Madlavning giver rigtige grunde til at spørge, vælge, vente og hjælpe. Hvordan du forbereder en enkel opskrift, modellerer kerneord og holder køkkenet sikkert uden at overtage det hele.",
+      "date": "2026-12-09",
+      "minutes": 5,
+      "url": "https://sono.click/da/blog/cooking-together/"
+    },
     {
       "slug": "paper-first",
       "title": "Papir først: tavlen uden batteri, der kommer med overalt",

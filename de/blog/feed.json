@@ -1,7 +1,31 @@
 {
   "language": "de",
-  "updated": "2026-11-15",
+  "updated": "2026-12-09",
   "posts": [
+    {
+      "slug": "the-tablet-is-not-a-treat",
+      "title": "Das Tablet ist keine Belohnung: UK und Bildschirmzeit-Regeln",
+      "description": "Allgemeine Bildschirmzeit-Grenzen können ein Kommunikationsgerät stummschalten. Wie du UK von Unterhaltung trennst, faire Grenzen setzt und die Stimme verfügbar hältst.",
+      "date": "2026-12-09",
+      "minutes": 5,
+      "url": "https://sono.click/de/blog/the-tablet-is-not-a-treat/"
+    },
+    {
+      "slug": "phone-calls-and-video-chats",
+      "title": "Telefonate und Videoanrufe: eine Stimme am anderen Ende",
+      "description": "Ein Anruf nimmt das Gesicht, das Zeigen und den gemeinsamen Raum weg. Praktische Wege, Skripte vorzubereiten, den Ton zu testen und mit UK im Gespräch zu bleiben.",
+      "date": "2026-12-09",
+      "minutes": 4,
+      "url": "https://sono.click/de/blog/phone-calls-and-video-chats/"
+    },
+    {
+      "slug": "cooking-together",
+      "title": "Zusammen kochen: UK am Küchentresen",
+      "description": "Kochen gibt echte Gründe zu fragen, zu wählen, zu warten und zu helfen. Wie du ein einfaches Rezept vorbereitest, Kernwörter modellierst und die Küche sicher hältst, ohne alles zu übernehmen.",
+      "date": "2026-12-09",
+      "minutes": 5,
+      "url": "https://sono.click/de/blog/cooking-together/"
+    },
     {
       "slug": "paper-first",
       "title": "Papier zuerst: das Board ohne Akku, das überallhin mitkommt",

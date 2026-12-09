@@ -1,7 +1,31 @@
 {
   "language": "pl",
-  "updated": "2026-11-15",
+  "updated": "2026-12-09",
   "posts": [
+    {
+      "slug": "the-tablet-is-not-a-treat",
+      "title": "Tablet to nie nagroda: AAC i zasady czasu przed ekranem",
+      "description": "Ogólne limity czasu przed ekranem mogą uciszyć urządzenie komunikacyjne. Jak oddzielić AAC od rozrywki, ustalić uczciwe granice i utrzymać głos dostępnym.",
+      "date": "2026-12-09",
+      "minutes": 4,
+      "url": "https://sono.click/pl/blog/the-tablet-is-not-a-treat/"
+    },
+    {
+      "slug": "phone-calls-and-video-chats",
+      "title": "Telefony i rozmowy wideo: głos po drugiej stronie linii",
+      "description": "Rozmowa telefoniczna zabiera twarz, wskazywanie i wspólny pokój. Praktyczne sposoby przygotowania scenariusza, sprawdzenia dźwięku i pozostania w rozmowie z AAC.",
+      "date": "2026-12-09",
+      "minutes": 4,
+      "url": "https://sono.click/pl/blog/phone-calls-and-video-chats/"
+    },
+    {
+      "slug": "cooking-together",
+      "title": "Gotowanie razem: AAC przy kuchennym blacie",
+      "description": "Gotowanie daje prawdziwe powody, by prosić, wybierać, czekać i pomagać. Jak przygotować prosty przepis, modelować słowa rdzenne i zachować bezpieczeństwo w kuchni, nie przejmując wszystkiego.",
+      "date": "2026-12-09",
+      "minutes": 4,
+      "url": "https://sono.click/pl/blog/cooking-together/"
+    },
     {
       "slug": "paper-first",
       "title": "Najpierw papier: tablica bez baterii, która jedzie wszędzie",

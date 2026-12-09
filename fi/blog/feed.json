@@ -1,7 +1,31 @@
 {
   "language": "fi",
-  "updated": "2026-11-15",
+  "updated": "2026-12-09",
   "posts": [
+    {
+      "slug": "the-tablet-is-not-a-treat",
+      "title": "Tabletti ei ole palkinto: AAC ja ruutuaikasäännöt",
+      "description": "Yleiset ruutuaikarajoitukset voivat vaientaa kommunikointilaitteen. Miten erottaa AAC viihteestä, asettaa reilut rajat ja pitää ääni saatavilla.",
+      "date": "2026-12-09",
+      "minutes": 3,
+      "url": "https://sono.click/fi/blog/the-tablet-is-not-a-treat/"
+    },
+    {
+      "slug": "phone-calls-and-video-chats",
+      "title": "Puhelut ja videopuhelut: ääni linjan toisessa päässä",
+      "description": "Puhelu ottaa pois kasvot, osoittamisen ja jaetun huoneen. Käytännön keinoja valmistella käsikirjoitus, testata ääni ja pysyä keskustelussa AAC:n kanssa.",
+      "date": "2026-12-09",
+      "minutes": 3,
+      "url": "https://sono.click/fi/blog/phone-calls-and-video-chats/"
+    },
+    {
+      "slug": "cooking-together",
+      "title": "Yhdessä kokkaaminen: AAC keittiötasolla",
+      "description": "Kokkaaminen antaa todellisia syitä pyytää, valita, odottaa ja auttaa. Miten valmistaa yksinkertainen resepti, mallintaa ydinsanoja ja pitää keittiö turvallisena ottamatta kaikkea haltuun.",
+      "date": "2026-12-09",
+      "minutes": 4,
+      "url": "https://sono.click/fi/blog/cooking-together/"
+    },
     {
       "slug": "paper-first",
       "title": "Paperi ensin: akuton taulu, joka kulkee kaikkialle",

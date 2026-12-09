@@ -1,7 +1,31 @@
 {
   "language": "en",
-  "updated": "2026-11-15",
+  "updated": "2026-12-09",
   "posts": [
+    {
+      "slug": "the-tablet-is-not-a-treat",
+      "title": "The tablet is not a treat: AAC and screen time rules",
+      "description": "Generic screen-time limits can silence a communication device. How to separate AAC from entertainment, set fair boundaries and keep the voice available.",
+      "date": "2026-12-09",
+      "minutes": 5,
+      "url": "https://sono.click/blog/the-tablet-is-not-a-treat/"
+    },
+    {
+      "slug": "phone-calls-and-video-chats",
+      "title": "Phone calls and video chats: keeping a voice on the line",
+      "description": "A call removes the face, the pointing and the shared room. Practical ways to prepare scripts, test the sound and stay in the conversation with AAC.",
+      "date": "2026-12-09",
+      "minutes": 5,
+      "url": "https://sono.click/blog/phone-calls-and-video-chats/"
+    },
+    {
+      "slug": "cooking-together",
+      "title": "Cooking together: AAC at the kitchen counter",
+      "description": "Cooking gives real reasons to ask, choose, wait and help. How to set up a simple recipe, model core words and keep the kitchen safe without taking over.",
+      "date": "2026-12-09",
+      "minutes": 5,
+      "url": "https://sono.click/blog/cooking-together/"
+    },
     {
       "slug": "paper-first",
       "title": "Paper first: the no-battery board that goes everywhere",
